@@ -1,0 +1,204 @@
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    line-height: 1.6;
+}
+
+/* Navbar */
+nav {
+    background: #111;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #00c6ff;
+}
+
+/* Hero Section */
+.hero {
+    height: 90vh;
+    background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+}
+
+.hero h1 {
+    font-size: 45px;
+}
+
+.hero p {
+    margin: 15px 0;
+    font-size: 18px;
+}
+
+.hero button {
+    padding: 12px 25px;
+    border: none;
+    background: #00c6ff;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.hero button:hover {
+    background: #0072ff;
+}
+
+/* Sections */
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+/* Cards */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    width: 280px;
+    padding: 20px;
+    background: #f4f4f4;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* About */
+#about {
+    background: #fff;
+}
+
+/* Experience */
+#experience {
+    background: #f4f4f4;
+}
+
+/* Contact */
+#contact {
+    background: #fff;
+}
+
+.contact p {
+    margin: 10px 0;
+}
+
+/* Footer */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- Navigation -->
+<nav>
+    <a href="#hero">Home</a>
+    <a href="#about">About</a>
+    <a href="#experience">Work</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero" id="hero">
+    <h1>Hello, I'm Rahul</h1>
+    <p>I am a Web Developer creating modern and responsive websites.</p>
+    <p>I help businesses grow with digital solutions.</p>
+    <button onclick="document.getElementById('contact').scrollIntoView()">Contact Me</button>
+</section>
+
+<!-- About Section -->
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a passionate web developer with skills in HTML, CSS, and JavaScript.
+        I enjoy building clean and user-friendly websites.
+    </p>
+    <p>
+        I completed my education in Computer Science and continuously improve my skills.
+    </p>
+    <p>
+        My goal is to become a professional full-stack developer and work on real-world projects.
+    </p>
+</section>
+
+<!-- Work Experience -->
+<section id="experience">
+    <h2>Work Experience</h2>
+    <div class="container">
+        <div class="card">
+            <h3>Portfolio Website</h3>
+            <p>Created a personal portfolio website using HTML & CSS.</p>
+        </div>
+        <div class="card">
+            <h3>E-commerce Project</h3>
+            <p>Developed an online shopping website design.</p>
+        </div>
+        <div class="card">
+            <h3>Blog Website</h3>
+            <p>Designed a blog platform with clean UI.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <p>Email: rahul@email.com</p>
+    <p>Phone: +91 9876543210</p>
+    <p>Address: Mumbai, India</p>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 Rahul | All Rights Reserved</p>
+    <p>
+        <a href="#" style="color:#00c6ff;">Privacy Policy</a> |
+        <a href="#" style="color:#00c6ff;">Terms</a>
+    </p>
+</footer>
+
+</body>
+</html>
